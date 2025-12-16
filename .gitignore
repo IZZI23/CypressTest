@@ -1,0 +1,6 @@
+/.idea
+/node_modules
+cypress/downloads
+.env
+cypress/screenshots/
+cypress/videos/
